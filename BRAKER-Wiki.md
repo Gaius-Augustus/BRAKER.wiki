@@ -4,7 +4,7 @@ The rapidly growing number of sequenced genomes requires fully automated methods
 
 However, the quality of RNA-Seq data that is available for annotating a novel genome is variable, and in some cases, RNA-Seq data is not available, at all.
 
-BRAKER2 is an extension of BRAKER1 which allows for **fully automated training** of the gene prediction tools **GeneMark-EX** [2,4,5] \cite{AlexandreLomsadze11282005,ter2008gene,GeneMark-ET} (EX = ES/ET/EP/ETP, all available for download under the name {_GeneMark-ES/ET_} and AUGUSTUS from RNA-Seq and/or protein homology information, and that integrates the extrinsic evidence from RNA-Seq and protein homology information into the **prediction**.
+BRAKER2 is an extension of BRAKER1 which allows for **fully automated training** of the gene prediction tools **GeneMark-EX** [2,4,5] (EX = ES/ET/EP/ETP, all available for download under the name {_GeneMark-ES/ET_} and AUGUSTUS from RNA-Seq and/or protein homology information, and that integrates the extrinsic evidence from RNA-Seq and protein homology information into the **prediction**.
 
 In contrast to other available methods that rely on protein homology information, BRAKER2 reaches high gene prediction accuracy even in the absence of the annotation of very closely related species and in the absence of RNA-Seq data. 
 
