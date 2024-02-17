@@ -1,10 +1,5 @@
 # Welcome to the BRAKER wiki!
 
-***
-**We are looking for a PhD student: [https://www.uni-greifswald.de/universitaet/information/stellenausschreibungen/oeffentliche-stellenausschreibungen/wissenschaftliches-personal/institut-fuer-mathematik-und-informatik-19sa01/](https://www.uni-greifswald.de/universitaet/information/stellenausschreibungen/oeffentliche-stellenausschreibungen/wissenschaftliches-personal/institut-fuer-mathematik-und-informatik-19sa01/)**
-***
-
-
 The rapidly growing number of sequenced genomes requires fully automated methods for accurate gene structure annotation. With this goal in mind, we have developed BRAKER1 [1], a combination of GeneMark-ET [2] and AUGUSTUS [3], that uses genomic and RNA-Seq data to automatically generate full gene structure annotations in novel genomes.
 
 However, the quality of RNA-Seq data that is available for annotating a novel genome is variable, and in some cases, RNA-Seq data is not available, at all.
